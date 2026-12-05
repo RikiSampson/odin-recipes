@@ -1,1 +1,2 @@
 # odin-recipes
+This is a simple recipe webpage that has three recipes (as of Dec 5, 2026): mapo tofu, japanese curry, and gochujang chicken. This is the project at the end of the HTML foundations section in the Odin Project and its purpose was for me to practice using standard HTML tags, such as unordered lists, ordered lists, emphasized text, headings, relative links, and images. Click on the links to navigate between the recipes! 
