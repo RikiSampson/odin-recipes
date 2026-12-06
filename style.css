@@ -1,0 +1,31 @@
+* {
+    margin-left: 6px; 
+    margin-right: 6px; 
+    font-family: Verdana, sans-serif;
+}
+
+.big-title {
+    background-color: goldenrod;
+    color: crimson; 
+    padding: 8px; 
+}
+
+.medium-heading {
+    background-color: goldenrod;
+    color: black; 
+    padding: 4px; 
+}
+
+.list {
+    border: 2px solid black; 
+    margin-left: 25px; 
+    margin-right: 25px; 
+    padding-top: 8px;
+    padding-bottom: 8px; 
+     
+}
+
+p {
+    margin-left: 25px; 
+    margin-right: 25px; 
+}
